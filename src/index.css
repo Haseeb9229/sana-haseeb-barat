@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-plum: #3b1d4a;
+  --color-plum-deep: #24122f;
+  --color-orchid: #7a458f;
+  --color-lilac: #c9aed4;
+  --color-beige: #f3e9dc;
+  --color-sand: #e6d7c3;
+  --color-ink: #2c2133;
+  --color-mist: #faf6f0;
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-serif: 'Libre Baskerville', Georgia, serif;
+  --font-script: 'Pinyon Script', cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-plum-deep);
+    color: var(--color-beige);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-lilac) 45%, transparent);
+    color: var(--color-plum-deep);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-lilac);
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+
+  .label-caps {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+  }
+
+  .plum-panel {
+    background:
+      radial-gradient(circle at top, rgba(122, 69, 143, 0.35), transparent 55%),
+      linear-gradient(180deg, #3b1d4a 0%, #24122f 100%);
+  }
+
+  .beige-card {
+    background: linear-gradient(160deg, #faf6f0 0%, #f3e9dc 55%, #e6d7c3 100%);
+    color: var(--color-ink);
+    border: 1px solid rgba(122, 69, 143, 0.18);
+    box-shadow: 0 24px 60px rgba(36, 18, 47, 0.28);
+  }
+
+  .ornate-ring {
+    border: 1px solid rgba(201, 174, 212, 0.45);
+    box-shadow:
+      inset 0 0 0 6px rgba(36, 18, 47, 0.08),
+      inset 0 0 0 7px rgba(122, 69, 143, 0.18);
+  }
+
+  .btn-plum {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    background: linear-gradient(145deg, rgba(122, 69, 143, 0.95), rgba(59, 29, 74, 0.95));
+    color: var(--color-beige);
+    border: 1px solid rgba(201, 174, 212, 0.45);
+    padding: 0.9rem 1.7rem;
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    box-shadow: 0 14px 30px rgba(36, 18, 47, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  }
+
+  .btn-plum:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 16px 34px rgba(36, 18, 47, 0.34);
+  }
+
+  .btn-beige {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    background: rgba(250, 246, 240, 0.12);
+    color: var(--color-beige);
+    border: 1px solid rgba(201, 174, 212, 0.4);
+    padding: 0.9rem 1.7rem;
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px);
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .btn-beige:hover {
+    background: rgba(250, 246, 240, 0.2);
+    border-color: rgba(201, 174, 212, 0.7);
+  }
+
+  .field-input {
+    width: 100%;
+    border: 1px solid rgba(122, 69, 143, 0.25);
+    background: rgba(250, 246, 240, 0.85);
+    color: var(--color-ink);
+    padding: 0.9rem 1rem;
+    font-family: var(--font-serif);
+    font-size: 1rem;
+  }
+
+  .field-input:focus {
+    outline: none;
+    border-color: var(--color-orchid);
+  }
+}
