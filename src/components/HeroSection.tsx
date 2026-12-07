@@ -31,7 +31,7 @@ export function HeroSection() {
         />
 
         <motion.h1
-          className="mx-auto max-w-2xl text-balance font-display text-[clamp(1.45rem,4.8vw,2.75rem)] font-medium leading-[1.25] tracking-[0.06em] text-beige"
+          className="mx-auto max-w-2xl text-balance font-display text-[clamp(1.25rem,4.2vw,2.35rem)] font-medium leading-[1.3] tracking-[0.05em] text-beige"
           {...fade(0.22, reduced)}
         >
           {bride.fullName}
@@ -46,7 +46,7 @@ export function HeroSection() {
         </motion.p>
 
         <motion.h1
-          className="mx-auto max-w-2xl text-balance font-display text-[clamp(1.45rem,4.8vw,2.75rem)] font-medium leading-[1.25] tracking-[0.06em] text-beige"
+          className="mx-auto max-w-2xl text-balance font-display text-[clamp(1.25rem,4.2vw,2.35rem)] font-medium leading-[1.3] tracking-[0.05em] text-beige"
           {...fade(0.45, reduced)}
         >
           {groom.fullName}

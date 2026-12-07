@@ -6,12 +6,12 @@ export const weddingConfig = {
   bride: {
     firstName: 'Sana',
     lastName: 'Rana',
-    fullName: 'Daughter of Muhammad Ramzan',
+    fullName: 'Sana Daughter of Muhammad Ramzan (Late)',
   },
   groom: {
     firstName: 'Haseeb',
     lastName: 'Ahmed Khan',
-    fullName: 'Son of Tariq Aziz',
+    fullName: 'Haseeb Son of Tariq Aziz (Late)',
   },
   monogram: 'S ♥ H',
 
